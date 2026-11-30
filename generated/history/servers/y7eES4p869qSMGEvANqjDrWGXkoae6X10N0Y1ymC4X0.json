@@ -8087,6 +8087,13 @@
       "hubs": [],
       "online": true,
       "fetched_at": "2026-11-30T10:22:22Z"
+    },
+    {
+      "players": 0,
+      "soft_max_players": 60,
+      "hubs": [],
+      "online": true,
+      "fetched_at": "2026-11-30T23:35:33Z"
     }
   ]
 }
