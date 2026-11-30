@@ -23,6 +23,7 @@ servers:
     - name: MonkeStation14
       addresses:
         - ss14://ss14.monkestation.com:1212
+        - ss14s://ss14-web.monkestation.com
       connect: true
     - name: Byrd Station
       addresses:
