@@ -680,6 +680,13 @@
       "hubs": [],
       "online": false,
       "fetched_at": "2026-12-10T22:07:37Z"
+    },
+    {
+      "players": 0,
+      "soft_max_players": 0,
+      "hubs": [],
+      "online": false,
+      "fetched_at": "2026-12-11T11:44:28Z"
     }
   ]
 }
