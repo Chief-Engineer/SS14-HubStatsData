@@ -2,12 +2,14 @@
   "default_server_name": "Unknown Server",
   "servers": {
     "-Ah7_J0ilef4BNHr2b5eRr-SaRsf2QxdpTZw53lNrTo": {
+      "players": 1,
       "hubs": [
         1
       ],
       "online": true
     },
     "-HpnwAC5LYZsr9R1RnUXlhBtkWDPGkaptBjeUwJiYcE": {
+      "players": 1,
       "hubs": [
         1
       ],
@@ -21,14 +23,13 @@
     },
     "-XsTzEmBnWsNhPa2KHcBmz2S28LSRkZd4gqRHQRmsPI": {
       "name": "Jamboree",
-      "players": 4,
+      "players": 1,
       "hubs": [
         1
       ],
       "online": true
     },
     "-dH7Qwux5vTOpK_eAdrEXtHLK2NPJE-YulKu5CLEKjE": {
-      "players": 2,
       "hubs": [
         1
       ],
@@ -39,25 +40,24 @@
       "online": false
     },
     "-t0YPzF5k-BKpnDXp0WCyXeHwHuvjfI29JKAR4MLSHM": {
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "05DntQDAFv6YZMHeOSPU_t2Dt3Mwie8cMvCgiYOC0Lk": {
+      "players": 25,
       "hubs": [
         1
       ],
       "online": true
     },
     "0Jgf4DsRhbV02FVn2ulur6gqvbd3t8jyVm07Ixnlkco": {
+      "players": 5,
       "hubs": [
         2
       ],
       "online": true
     },
     "0L5u6dJwfFnMeh1HAZoz10gocXoQEyNB26sqZzHPg5E": {
-      "players": 4,
+      "players": 6,
       "hubs": [
         1
       ],
@@ -79,16 +79,13 @@
       "online": true
     },
     "1wsCTvppj1WLC1S2WzUe_JPAJbrVMO4p5dYmJFPuTaA": {
-      "players": 9,
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "2Iox7pQjgWfVNdiX6CdomFlTJlweFPFD4lzDlqUcngo": {
       "online": false
     },
     "2MuTjtCQsVJSte4OGwn8hb1Y7VERrBRBJGAZTjowN9o": {
+      "players": 2,
       "hubs": [
         1
       ],
@@ -98,7 +95,7 @@
       "online": false
     },
     "3IY9wp6QkaBMDe-pCHLmPq6tFq9VVq1dix1OMTwnxw4": {
-      "players": 14,
+      "players": 6,
       "hubs": [
         1
       ],
@@ -108,6 +105,7 @@
       "online": false
     },
     "4KkGPrdplvu_GYa88YASyFxMHk8yXpNiBuZssNO2Les": {
+      "players": 2,
       "hubs": [
         1
       ],
@@ -127,14 +125,14 @@
       "online": false
     },
     "4dBrKzas_K79d9YrGLkwURDMzDd5uPnoQFaL1VtA3Pg": {
-      "players": 11,
+      "players": 71,
       "hubs": [
         1
       ],
       "online": true
     },
     "4n0aUnMIwAYKY1_UhNpznU6XT9uMIv98_-lCkYaQ-Cg": {
-      "players": 2,
+      "players": 8,
       "hubs": [
         1
       ],
@@ -151,7 +149,7 @@
     },
     "51ibKl1Pmvl1NYquNmagvWR15PGfMjykzKW8VtVCOq4": {
       "name": "Moffstation",
-      "players": 33,
+      "players": 34,
       "online": true
     },
     "5Ko5oE5XHeGFCyDHu3y9gbtnApopeS5ODQtcVUbCG5o": {
@@ -170,6 +168,7 @@
       "online": true
     },
     "5WioPoe8UWcrsBTFBoj8husjEC8Zmp7CDigw3977z9A": {
+      "players": 4,
       "hubs": [
         1
       ],
@@ -191,7 +190,7 @@
     },
     "66fluP9yAOd_d34dFOC3H8_XWUeuD1Miz-FWZyTUeYo": {
       "name": "Omu - Pelican",
-      "players": 66,
+      "players": 86,
       "hubs": [
         1
       ],
@@ -199,7 +198,7 @@
     },
     "6DN69EFn8ZDKhEWoaj_GAW_iHo0q0Ud8tlDcv03oNCE": {
       "name": "Corvax - Frontier",
-      "players": 11,
+      "players": 20,
       "hubs": [
         1
       ],
@@ -207,7 +206,7 @@
     },
     "6NWc0FIWq7JDdkUYeDbKCJmtpXxXlZ8OXaePeoudYJA": {
       "name": "Hardlight Sector",
-      "players": 88,
+      "players": 84,
       "hubs": [
         1,
         2
@@ -227,6 +226,7 @@
       "online": true
     },
     "7fMJYabnmOzsmFicdh-WHXXacz9Lx94G8Stj9QNTl38": {
+      "players": 3,
       "hubs": [
         1
       ],
@@ -257,7 +257,10 @@
       "online": false
     },
     "8r-OVdqovau4UlzkTmi_dpbk_hD0a71U_4YbL8g70OU": {
-      "online": false
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "9661NWSHKjGxVGieVAGaedQesDK4xj_WSrp2RyOK7Gw": {
       "online": false
@@ -308,7 +311,10 @@
       "name": "Delta-v - Apoapsis",
       "address": "ss14s://apoapsis.deltav.gay:443",
       "connect": true,
-      "players": 69,
+      "players": 61,
+      "hubs": [
+        1
+      ],
       "online": true
     },
     "CJOPlsWQwAaQzHZWg9aBi8DPMe8mQMuvYY2j_Esf0Pc": {
@@ -331,7 +337,6 @@
       "name": "Starlight - Delta",
       "address": "ss14://starlight.network:31204",
       "connect": true,
-      "players": 1,
       "hubs": [
         1
       ],
@@ -350,6 +355,7 @@
       "online": false
     },
     "DxePKcjSRpZ9U25zsEJsl6UzqY6eyVHCXJOFLOQZiiE": {
+      "players": 1,
       "hubs": [
         1
       ],
@@ -357,7 +363,7 @@
     },
     "EBWV7XU3htaYV_co4BVFwyhr9SKB_fcJI8yNWkwRHJs": {
       "name": "RatBite Station",
-      "players": 39,
+      "players": 34,
       "hubs": [
         1
       ],
@@ -376,13 +382,14 @@
       "online": false
     },
     "FVIh2Z4Cz2LIsij7iuBCYPQJwo8RMSd9Wn3Gvncyj_M": {
+      "players": 5,
       "hubs": [
         1
       ],
       "online": true
     },
     "FZqumZNYPEIBFcYHl3-OksII7GsP2weP1HRKTfOjk9I": {
-      "players": 1,
+      "players": 6,
       "hubs": [
         1
       ],
@@ -395,14 +402,17 @@
       "online": true
     },
     "FjsKSBUkgc9KDJj2Vv106o63muPscYjXLJ7m0W7DenY": {
-      "players": 1,
+      "players": 9,
       "hubs": [
         1
       ],
       "online": true
     },
     "FshItl3cwmoUF0giSecJpCFDD1xStmfezfE0kjX_qUQ": {
-      "online": false
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "FuDQaR2nIWjnLy7MSQHBoQbaHNDxFP6r0iDymRM0VRA": {
       "hubs": [
@@ -412,18 +422,14 @@
     },
     "GQG_ncVcExpnqhIXmyNIdd-QcUwKhsUxVp_jAos9Exk": {
       "name": "Space Stories Marine Corps - Core",
-      "players": 55,
+      "players": 155,
       "hubs": [
         1
       ],
       "online": true
     },
     "GYQZ-Dgiz7Sj2_pHFky72-SNiq6Dkm86PkDxwryDMz0": {
-      "players": 2,
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "GhC8Zo2ALpFiBMiNXl2oh-CnX6ISq0o5ehqqO53Qmj0": {
       "hubs": [
@@ -448,7 +454,11 @@
       "online": false
     },
     "IiKWuU5GE7euUQjAa8ZiW2mxKIWm4xl4Pry6poBEUo4": {
-      "online": false
+      "players": 41,
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "IjaXeHDmz8WfX6hX7IuvnJ5k61T19ZqjwF1OfP4U7aA": {
       "hubs": [
@@ -473,14 +483,14 @@
     },
     "J0a3grrK8FxLMnAtRZTGaXorLUoxmcbcZjUTsweM9OA": {
       "name": "Funky Station - Cirno",
-      "players": 41,
+      "players": 63,
       "hubs": [
         1
       ],
       "online": true
     },
     "JTYJxNoipyO_pNl-k77sfDhEd3Jz1zJdHVyek0CDEfE": {
-      "players": 4,
+      "players": 14,
       "hubs": [
         1
       ],
@@ -493,7 +503,7 @@
       "name": "Starlight - Alpha",
       "address": "ss14://starlight.network:31201",
       "connect": true,
-      "players": 189,
+      "players": 197,
       "hubs": [
         1
       ],
@@ -524,23 +534,20 @@
       "online": true
     },
     "L6OKhwKArEPzCeOuwpyHGjGsK_pjMRT55zZ1FCmafI0": {
-      "online": true
+      "online": false
     },
     "LH3fjGcc27HYfDC0gUDTEKXHIOA2a20rOW6NKKWt4kA": {
-      "players": 30,
+      "players": 109,
       "hubs": [
         1
       ],
       "online": true
     },
-    "LJ2OcwAHMxgjCs6ilX8K6vVRVrUenZLlWcPv97K1Y9w": {
-      "online": false
-    },
     "LKWq6PCBT-9htLmzwIM9YfgDN2aeinpAIZWqzucrKks": {
       "name": "Wizard's Den - Lizard",
       "address": "ss14s://lizard.spacestation14.com:443",
       "connect": true,
-      "players": 80,
+      "players": 65,
       "hubs": [
         1
       ],
@@ -553,7 +560,7 @@
       "online": false
     },
     "LRqs9GVCeMLwQhfHH9wgoKlPGjtFtrgzjt0ga7K52nE": {
-      "players": 5,
+      "players": 78,
       "hubs": [
         1
       ],
@@ -567,27 +574,29 @@
     },
     "N6suS1FhU05ldvnqa4eppfOfOgKPDMB0DlYfvO-x-c0": {
       "name": "Rouny's Marine Corps - Normandy",
-      "hubs": [
-        1
-      ],
+      "players": 27,
       "online": true
     },
     "NSdLPGJ-4A43-EVGWXbrZOZiLbZk91lrGCq4RW5YwWk": {
       "name": "Goob - Basileus",
       "address": "ss14s://omega.goobstation.com:443",
       "connect": true,
-      "players": 32,
+      "players": 85,
       "hubs": [
         1
       ],
       "online": true
     },
     "NYud-LWiVfRwHZPGaFziRwK32oqO99cncRiGfigP5yg": {
-      "online": false
+      "players": 1,
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "Nnl9TFykvJdja-i5sTDW_V-0NBy7ZhWqlXQWqOrKTbU": {
       "name": "Triad Sector",
-      "players": 33,
+      "players": 29,
       "hubs": [
         1
       ],
@@ -616,14 +625,13 @@
     },
     "OvQ03W1cbwNS-P50yAxwdotw-EII6YhcQ1NlpQeLyos": {
       "name": "Wayfarer",
-      "players": 22,
+      "players": 27,
       "hubs": [
         1
       ],
       "online": true
     },
     "P82e2gy4Z5x42NAGsvotD9onK4-I6BGWKf7SMhDaZ3c": {
-      "players": 1,
       "hubs": [
         1
       ],
@@ -633,13 +641,10 @@
       "online": false
     },
     "PgCp6P1SGXdxVHt-3Fv3V6Rk8LJdHzsKSJATm5M4uPk": {
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "Q18G7FdsuREb5EAKCQm7fbZLSUNaSwPTuEto9vZokfA": {
-      "players": 50,
+      "players": 76,
       "hubs": [
         1
       ],
@@ -671,33 +676,31 @@
       "online": false
     },
     "Qw1voljCLDtoMrfo8gKLxBwuaW5gscuzA9Bkx4nGPpQ": {
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "R1ArcUxrA5-F4Vpb5WUDEG_57ZsEIrBbQwQFHaIGFNg": {
-      "players": 3,
+      "players": 9,
       "hubs": [
         1
       ],
       "online": true
     },
     "RG_7FnAXCQSIG8v8oQeUQDnAUAzuYVk34qhX7hIowKY": {
+      "players": 22,
       "hubs": [
         1
       ],
       "online": true
     },
     "RXFAH681g77urD6q_O25oniWow5hsqKMtNrKIx_0KKA": {
-      "players": 1,
+      "players": 8,
       "hubs": [
         1
       ],
       "online": true
     },
     "Rec9x6Z-8u31UpE1VtrtdKlpkAaBc3gYOeaKKdRep9U": {
-      "players": 2,
+      "players": 3,
       "hubs": [
         1
       ],
@@ -729,13 +732,9 @@
       "online": true
     },
     "SaXpVnAoLsJNcyXZxjhcm85W6mgPKMZu1zX8gb5xgCQ": {
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "ShbSIN6Gj8ijCxKYvoUChKBEG9TH79lowuA_YSOBB4A": {
-      "players": 1,
       "hubs": [
         1
       ],
@@ -758,6 +757,7 @@
       "online": true
     },
     "TwXU7poCVv9ya5RudBW-Y_7X3G7pVhoetrnrTlFRf2o": {
+      "players": 2,
       "hubs": [
         1
       ],
@@ -773,6 +773,7 @@
       "online": true
     },
     "UAoCqpJHlLaiTRCcmilDU7pwbUf1Zfm9YG55QL5zHbA": {
+      "players": 2,
       "hubs": [
         1
       ],
@@ -780,11 +781,7 @@
     },
     "UGehM2x0645DMCLlpl8S9evFowVlV2VvlVMcAo42F6A": {
       "name": "Harmony",
-      "players": 32,
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "UJwPl8iJpYD8yMzelU0-16LYAZ-69oEsAlYWIudQJ2g": {
       "online": false
@@ -814,7 +811,7 @@
       "name": "Wizard's Den - Salamander",
       "address": "ss14s://salamander.spacestation14.com:443",
       "connect": true,
-      "players": 4,
+      "players": 38,
       "hubs": [
         1
       ],
@@ -824,7 +821,7 @@
       "name": "Goob - Sigma",
       "address": "ss14s://sigma.goobstation.com:443",
       "connect": true,
-      "players": 46,
+      "players": 72,
       "hubs": [
         1
       ],
@@ -837,7 +834,7 @@
       "online": true
     },
     "W6G00T9OUs9Kbsj41kDkMCYwmrBmytgTonc1nxJAEhg": {
-      "players": 3,
+      "players": 26,
       "hubs": [
         1
       ],
@@ -856,7 +853,7 @@
       "online": true
     },
     "WLRiUPMEcdvbtAUk-JghwljJzRfE1XEI39kfFRCOujo": {
-      "players": 4,
+      "players": 17,
       "hubs": [
         1
       ],
@@ -873,7 +870,7 @@
     },
     "Y4wzmKn04c7oesNSKvmr0lfahXCW_AJdd4RWQwpioNg": {
       "name": "Monolith Babel",
-      "players": 15,
+      "players": 12,
       "hubs": [
         1
       ],
@@ -890,13 +887,14 @@
       "name": "Starlight - Epsilon",
       "address": "ss14://starlight.network:31203",
       "connect": true,
-      "players": 31,
+      "players": 19,
       "hubs": [
         1
       ],
       "online": true
     },
     "YNfDfSHX9_abg8Plvhapu7-A3qGlG42ET_fxemL8e0k": {
+      "players": 1,
       "hubs": [
         1
       ],
@@ -928,6 +926,7 @@
       "online": true
     },
     "_8NGf68uIGx1AHpL_wYr2HUhzJbrr13X_TBPcXy75Bo": {
+      "players": 3,
       "hubs": [
         1
       ],
@@ -946,16 +945,26 @@
       "online": true
     },
     "_fIW0gGSbv06jp9y8gGRSPqVH0LdNZQLr8F1H10L7fw": {
-      "online": false
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "_xmUWw3DYsAo3xF9lI3cojKtPUi4JeeHpHtYh0v792U": {
-      "online": false
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "aE_W9no2geGnEADShPLBIeKPLMPT8JO_UTp0E4Olcq0": {
-      "online": false
+      "players": 22,
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "aPbm7v9a81pVHquKjUPCJYxhVoYVnX21keIBD6-FAto": {
-      "players": 5,
+      "players": 15,
       "hubs": [
         1
       ],
@@ -965,6 +974,7 @@
       "online": false
     },
     "aUD9mUEsfzBY2jrvCzPUXAnyiwUMAWMeHSyOfoi6Abo": {
+      "players": 1,
       "hubs": [
         1
       ],
@@ -974,6 +984,7 @@
       "online": false
     },
     "aylUSVkkTzinZhdIOmsKGs0sL-C6iV9D_QJyHcz4HUQ": {
+      "players": 1,
       "hubs": [
         1
       ],
@@ -981,7 +992,7 @@
     },
     "b2kjvzJ0a17HpVi27o3wZE_2tZZP9QUVCThjIKAs2iY": {
       "name": "Afterlight",
-      "players": 68,
+      "players": 43,
       "hubs": [
         1
       ],
@@ -994,6 +1005,7 @@
       "online": false
     },
     "bHdSz3fZ7uJDw7HcKpYiUBDCYFgeTEHD0cgMGJciPTs": {
+      "players": 12,
       "hubs": [
         1
       ],
@@ -1001,7 +1013,7 @@
     },
     "bvMtO8wNxOagwC5fMGVzvT3haYO-EWDCOdA_x-tcBbA": {
       "name": "TraumaStation",
-      "players": 24,
+      "players": 30,
       "hubs": [
         1
       ],
@@ -1017,54 +1029,47 @@
       "online": false
     },
     "cWAE4zVk_LPxnGKlp8B1Snm00sCG6t6fGzZ8EBC35ro": {
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "cs5wZdJsmW-8fjnf18tF8D9IaWHvQLrY5KAwunHhERk": {
-      "players": 3,
+      "players": 17,
       "hubs": [
         1
       ],
       "online": true
     },
     "d2EwzJDQyECVsB1DEZ-H7uxC0riF_UvTvC8eWoNXlwY": {
-      "players": 36,
+      "players": 108,
       "hubs": [
         1
       ],
       "online": true
     },
     "dDBZJR4shFwYZssLuw3l7Ekv_m0fJrqvkQ6dZucSFIw": {
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "dFD_QyDdzaNWr4Iasr2nZS9H0ZjQrrL5xUzQq4HFOuw": {
-      "players": 2,
+      "players": 6,
       "hubs": [
         1
       ],
       "online": true
     },
     "daEWxAAAU97yvHZy6a6lLkMhYr_tRLUA0UrNV-2TuV4": {
-      "players": 2,
+      "players": 3,
       "hubs": [
         1
       ],
       "online": true
     },
     "dk_LWkp07m48n2ekT0V7SGFQ1qphhRLoIYLdxpNq-Ds": {
-      "players": 15,
+      "players": 67,
       "hubs": [
         1
       ],
       "online": true
     },
     "dpBNNrI2BVlYB7OuvXMPeWq2pmqZ_34Un-cblWdzgAM": {
-      "players": 6,
       "hubs": [
         1
       ],
@@ -1075,14 +1080,14 @@
     },
     "eA6-ZXXvAwD1P_BHb9E0G7xb17o2iXCxQiZCIkCuMb4": {
       "name": "Carpmosia",
-      "players": 16,
+      "players": 27,
       "hubs": [
         1
       ],
       "online": true
     },
     "eHJ41CnzTdtarWbfrEzxu5WT6K9Q2yhsuLGsIvGVhMQ": {
-      "players": 2,
+      "players": 8,
       "hubs": [
         1
       ],
@@ -1092,7 +1097,11 @@
       "online": false
     },
     "eW7OUF4adH5_VMG_a9EebEkLTsycn0daUqGxQI15_wY": {
-      "online": false
+      "players": 6,
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "eWeeFKPpLJWhGPPHoDqkIGE904UfiHloA563UR_KTJM": {
       "hubs": [
@@ -1116,33 +1125,30 @@
       "name": "Starlight - Beta",
       "address": "ss14://starlight.network:31202",
       "connect": true,
-      "players": 66,
+      "players": 64,
       "hubs": [
         1
       ],
       "online": true
     },
     "fOahEphfox8-SuVVuTQX9S7DcLnl9p20UG9_1elvy04": {
-      "players": 1,
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "f_tsgqefPMUHfi58TSmOHUAAli1OEGB0xqLgUE9ilLU": {
+      "players": 32,
       "hubs": [
         1
       ],
       "online": true
     },
     "fboHOGEKVO3-ROTBzYb_rpTliut9xmqelx7EKf_GPDA": {
-      "players": 3,
       "hubs": [
         1
       ],
       "online": true
     },
     "fgPekR-Sh43keW8EWHc7B7eDdTHfXJCTW8ymaEtBcJ0": {
+      "players": 31,
       "hubs": [
         1,
         2
@@ -1153,7 +1159,6 @@
       "online": false
     },
     "foCO5NpnLByu1JOlOi4YDFtQYwfsQSbT8mFzJEDXICY": {
-      "players": 2,
       "hubs": [
         1
       ],
@@ -1163,12 +1168,16 @@
       "online": false
     },
     "gNhzUOsAL7RwPFliKpHxMxG2qOEKqH2sUjQewMxggq8": {
-      "online": false
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "gQDHIShKhX57yxl6VKKsaUYTdqaUYXtJlPc4aGl0zV4": {
       "online": false
     },
     "gQaL7cig06fe_BoQWUkcVbGZPb1hpepkeijEhEAaBNI": {
+      "players": 48,
       "hubs": [
         1
       ],
@@ -1181,13 +1190,17 @@
       "online": false
     },
     "gjsSCq4IAhdJtiyi9FieefO-fQgwsbv5GrV6gJOKaec": {
-      "online": false
+      "players": 13,
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "gpsbgZGRk6rVLpeyC9FG3D9dV2hkyalh22OquzfDm9M": {
       "name": "Rouny's Marine Corps - Alamo",
       "address": "ss14://104.243.34.95:1212",
       "connect": true,
-      "players": 154,
+      "players": 200,
       "hubs": [
         1
       ],
@@ -1210,7 +1223,7 @@
       "online": false
     },
     "i9vis_B-uXfu6ok2LxdImoy8zSWdw8Kxzc3FjNKNa9w": {
-      "players": 3,
+      "players": 13,
       "hubs": [
         1
       ],
@@ -1229,6 +1242,7 @@
       "name": "MonkeStation14",
       "address": "ss14s://ss14-web.monkestation.com:443",
       "connect": true,
+      "players": 15,
       "hubs": [
         1
       ],
@@ -1244,35 +1258,32 @@
       "online": false
     },
     "jYUQrkFyHF88BcuvxXyRehXI9vhAqQa8pZ-kWI92noY": {
-      "players": 15,
+      "players": 73,
       "hubs": [
         1
       ],
       "online": true
     },
     "jeKJzB9DMTFxEG7uy0oYYn_8c0lDI6YJMbUQHUnOVp0": {
-      "players": 3,
+      "players": 14,
       "hubs": [
         1
       ],
       "online": true
     },
     "jeqmRuwNg3hQT07cMEAgVOcaY4Z_TnnjVQEvzHZSyIo": {
-      "players": 5,
+      "players": 18,
       "hubs": [
         1
       ],
       "online": true
     },
     "k2qldQE_GnWA66-jaSsVRJhHRrDtM14nh7UT7ICLT2g": {
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "kJb_6oWKvE87mYVTjUP5H9R4DYWNXpa8X_Dgc_KC2h8": {
       "name": "Omu - Magpie",
-      "players": 14,
+      "players": 5,
       "hubs": [
         1
       ],
@@ -1298,7 +1309,10 @@
       "online": true
     },
     "kmrzHZhJIRTP8F-9AEDcyNlC-YhRJx_L1l2ijyayKlk": {
-      "online": false
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "ktah7rmZzmtt48otOJxGhs5DKrEoVK4uaF5Lx_1cMeY": {
       "name": "Trieste Port",
@@ -1315,12 +1329,14 @@
       "online": true
     },
     "l-JuRcL8YPQwx9JqAELItiFwKp7hgnUZ962G4CDMfZ0": {
+      "players": 2,
       "hubs": [
         1
       ],
       "online": true
     },
     "l3t3ZHbRfCBqWuCszTGccT_O30bTLnL-XPQ6INKwQ7s": {
+      "players": 20,
       "hubs": [
         1
       ],
@@ -1336,7 +1352,7 @@
       "name": "Wizard's Den - Leviathan",
       "address": "ss14s://leviathan.spacestation14.com:443",
       "connect": true,
-      "players": 66,
+      "players": 75,
       "hubs": [
         1
       ],
@@ -1351,15 +1367,12 @@
     },
     "lvOokGMibQonIrwL40tKIhpcHKlYCpWRxKIv5zs64BU": {
       "name": "Corvax - Вега",
-      "players": 4,
-      "hubs": [
-        1
-      ],
+      "players": 26,
       "online": true
     },
     "mCFfgk2p3iOZxXye2XnTfmeMVknIOhxJdPmvLx6LJjM": {
       "name": "Colonial Marines Universe",
-      "players": 104,
+      "players": 111,
       "hubs": [
         1
       ],
@@ -1378,7 +1391,10 @@
       "online": false
     },
     "nMwXmZpbRutiTWospqYKYWYRXbrh7tgKfFPixE3oOA0": {
-      "online": false
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "o5l1gKcBRc63BCFCi-_rV2MnX1CZ-SbOMsCdtUohzLs": {
       "name": "Misfits: Nuclear Wasteland 2296",
@@ -1398,15 +1414,11 @@
       "online": false
     },
     "p5_MRZWFFMcgbGcA9lIAvtnnQow1ktoyud923u7-EeQ": {
-      "players": 2,
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "pDWWprxv1g_4OqRzE7zAFVx1YvlkRW-RYBPajRExrwU": {
       "name": "Byrd Station",
-      "players": 41,
+      "players": 47,
       "hubs": [
         1
       ],
@@ -1419,7 +1431,6 @@
       "online": false
     },
     "pZOPu8cJhsiH9IhB3JLuksPXRzG7NXj_288h94RfG4I": {
-      "players": 1,
       "hubs": [
         1
       ],
@@ -1432,7 +1443,7 @@
       "online": true
     },
     "qRuz4ilXOYfRbPgh9nTLE035F-FAojhbAgNVdAtB5x8": {
-      "players": 2,
+      "players": 4,
       "hubs": [
         1
       ],
@@ -1461,10 +1472,7 @@
       "name": "Corvax - Goob",
       "address": "ss14s://game1.station14.ru:443/void/server",
       "connect": true,
-      "players": 3,
-      "hubs": [
-        1
-      ],
+      "players": 54,
       "online": true
     },
     "rMx3-0RYN9-JwiRzfRbHbCRLg4Ut_MD9KvfyRHRDtII": {
@@ -1477,14 +1485,14 @@
       "online": false
     },
     "rbv_c-6RtD8vr2XNwgvPU3WJTTqM7TG_xk4ypHnPIMk": {
-      "players": 22,
+      "players": 83,
       "hubs": [
         1
       ],
       "online": true
     },
     "rl25RJwTPM2GKmN4ZdU2EVvKD-6Jnf5ALKMPkA4KA_8": {
-      "players": 9,
+      "players": 44,
       "hubs": [
         1
       ],
@@ -1495,14 +1503,14 @@
       "online": false
     },
     "ryye5tW08LlpP2zDns6d_bKeHE75QJ9KHPzlYLndDok": {
-      "players": 4,
+      "players": 65,
       "hubs": [
         1
       ],
       "online": true
     },
     "s63mvKRW29NFPKu7okXIWTReFGzFmVEjOWy72SyCxCA": {
-      "players": 2,
+      "players": 3,
       "hubs": [
         1
       ],
@@ -1521,6 +1529,7 @@
       "online": false
     },
     "t2nnoZ9ghTi8UyzvICOlcDfFNnfjFdP0kAXS9V68In8": {
+      "players": 1,
       "hubs": [
         1
       ],
@@ -1528,7 +1537,7 @@
     },
     "t3EL_ZyxSExYW60Cq4nsN3WSLoZ_M41YgPoUqJ642hk": {
       "name": "StarHorizon Frontier",
-      "players": 1,
+      "players": 10,
       "hubs": [
         1
       ],
@@ -1553,7 +1562,7 @@
       "online": false
     },
     "tfihpJXqsJstgolgDMScxQwb_-MybZ_LVRoYeVDZJT0": {
-      "players": 1,
+      "players": 52,
       "hubs": [
         1
       ],
@@ -1575,7 +1584,7 @@
       "online": false
     },
     "uC1tpz0S2B9AjFZdGi4TRjOBnMQdgVazDlpRv0cSkag": {
-      "players": 29,
+      "players": 77,
       "hubs": [
         1
       ],
@@ -1598,9 +1607,8 @@
       "online": false
     },
     "ugH4Iq6a68HEIiZGojAFn2Z3xqv01DPGuzjmmFzVUSo": {
-      "players": 132,
+      "players": 125,
       "hubs": [
-        1,
         2
       ],
       "online": true
@@ -1612,6 +1620,7 @@
       "name": "Goob - Alpha",
       "address": "ss14s://alpha.goobstation.com:443",
       "connect": true,
+      "players": 7,
       "hubs": [
         1
       ],
@@ -1624,10 +1633,7 @@
       "online": false
     },
     "va_uqtGAaPOVFeZ4epfSklUZdig1HDR33EB-YjK0X3s": {
-      "hubs": [
-        1
-      ],
-      "online": true
+      "online": false
     },
     "vp6rm4DTIzgubiNK8PabCdjSkGts2QM28YgmT53NZ6Y": {
       "hubs": [
@@ -1636,12 +1642,14 @@
       "online": true
     },
     "wuSgSLWgXUQibFGTDX7ELjYDdAgUqWhsVqFfRt9OfFI": {
+      "players": 3,
       "hubs": [
         1
       ],
       "online": true
     },
     "xPUbbz_bLW5l1bLj7se62D7h49C2A_af_bZ1HvT0zjM": {
+      "players": 2,
       "hubs": [
         1
       ],
@@ -1655,6 +1663,7 @@
     },
     "xohvx-BnkUusZfoeAR7P60XgU8F0F2xwgvFnQG5E9Do": {
       "name": "Corvax - FALLOUT",
+      "players": 10,
       "hubs": [
         1
       ],
@@ -1671,10 +1680,13 @@
       "online": false
     },
     "yLkY5nlGwFsRYara8ky6-s6--paH1oRHSWPna7jBYKc": {
-      "online": false
+      "hubs": [
+        1
+      ],
+      "online": true
     },
     "yVwkrSSgu21dBynQkBgKawQuYfFEnt0BOHD90daSWJA": {
-      "players": 5,
+      "players": 18,
       "hubs": [
         1
       ],
@@ -1702,7 +1714,7 @@
       "name": "Frontier - Hypatia",
       "address": "ss14://hypatia.frontierstation14.com:1212",
       "connect": true,
-      "players": 34,
+      "players": 30,
       "hubs": [
         1
       ],
@@ -1710,7 +1722,7 @@
     },
     "zfj1AYEyQZfZH4w8mIfvPEJI1E1T5cPJLXXmyWlUe-4": {
       "name": "Euphoria Station",
-      "players": 54,
+      "players": 61,
       "hubs": [
         1
       ],
@@ -1738,5 +1750,5 @@
       "online": false
     }
   },
-  "fetched_at": "2026-12-12T05:24:09Z"
+  "fetched_at": "2026-12-12T20:59:37Z"
 }
