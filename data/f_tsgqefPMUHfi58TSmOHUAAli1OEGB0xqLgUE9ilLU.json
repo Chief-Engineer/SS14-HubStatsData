@@ -1,11 +1,11 @@
 {
   "name": "Unknown Server",
-  "players": 64,
+  "players": 70,
   "soft_max_players": 90,
   "hubs": [
     1
   ],
   "online": true,
-  "last_online": "2026-12-19T13:55:49Z",
-  "fetched_at": "2026-12-19T13:55:49Z"
+  "last_online": "2026-12-19T18:10:11Z",
+  "fetched_at": "2026-12-19T18:10:11Z"
 }
