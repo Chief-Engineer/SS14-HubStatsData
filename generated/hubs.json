@@ -2,13 +2,13 @@
   "1": {
     "name": "Space Station 14",
     "color": "blue",
-    "players": 2763,
-    "server_count": 197
+    "players": 3399,
+    "server_count": 202
   },
   "2": {
     "name": "Space Station Beyond",
     "color": "red",
-    "players": 132,
+    "players": 203,
     "server_count": 5
   },
   "3": {
