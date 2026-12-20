@@ -5990,6 +5990,11 @@
       "total_players": 2585,
       "server_count": 201,
       "fetched_at": "2026-12-20T00:34:06Z"
+    },
+    {
+      "total_players": 1985,
+      "server_count": 197,
+      "fetched_at": "2026-12-20T05:58:49Z"
     }
   ]
 }
