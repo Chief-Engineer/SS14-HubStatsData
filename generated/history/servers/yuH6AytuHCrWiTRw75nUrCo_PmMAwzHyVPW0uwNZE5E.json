@@ -391,6 +391,13 @@
       "hubs": [],
       "online": false,
       "fetched_at": "2026-12-21T00:16:14Z"
+    },
+    {
+      "players": 0,
+      "soft_max_players": 0,
+      "hubs": [],
+      "online": false,
+      "fetched_at": "2026-12-21T06:05:27Z"
     }
   ]
 }
