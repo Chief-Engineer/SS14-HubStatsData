@@ -1,9 +1,9 @@
 {
   "name": "Moffstation",
-  "players": 17,
+  "players": 0,
   "soft_max_players": 100,
   "hubs": [],
   "online": true,
-  "last_online": "2026-12-21T06:05:27Z",
-  "fetched_at": "2026-12-21T06:05:27Z"
+  "last_online": "2026-12-21T15:59:38Z",
+  "fetched_at": "2026-12-21T15:59:38Z"
 }
