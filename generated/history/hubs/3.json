@@ -6215,6 +6215,11 @@
       "total_players": 0,
       "server_count": 1,
       "fetched_at": "2026-12-31T10:26:29Z"
+    },
+    {
+      "total_players": 0,
+      "server_count": 1,
+      "fetched_at": "2026-12-31T18:02:46Z"
     }
   ]
 }

@@ -1996,6 +1996,15 @@
       "hubs": [],
       "online": false,
       "fetched_at": "2026-12-31T10:26:29Z"
+    },
+    {
+      "players": 7,
+      "soft_max_players": 35,
+      "hubs": [
+        1
+      ],
+      "online": true,
+      "fetched_at": "2026-12-31T18:02:46Z"
     }
   ]
 }
