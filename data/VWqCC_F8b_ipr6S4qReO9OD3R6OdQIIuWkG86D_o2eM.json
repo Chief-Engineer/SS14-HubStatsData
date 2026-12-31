@@ -1,9 +1,11 @@
 {
   "name": "Wizard's Den - Salamander",
-  "players": 2,
+  "players": 17,
   "soft_max_players": 80,
-  "hubs": [],
+  "hubs": [
+    1
+  ],
   "online": true,
-  "last_online": "2026-12-31T10:26:29Z",
-  "fetched_at": "2026-12-31T10:26:29Z"
+  "last_online": "2026-12-31T18:02:46Z",
+  "fetched_at": "2026-12-31T18:02:46Z"
 }
