@@ -11171,6 +11171,15 @@
       ],
       "online": true,
       "fetched_at": "2026-12-31T23:50:54Z"
+    },
+    {
+      "players": 3,
+      "soft_max_players": 60,
+      "hubs": [
+        1
+      ],
+      "online": true,
+      "fetched_at": "2027-01-01T05:49:01Z"
     }
   ]
 }
