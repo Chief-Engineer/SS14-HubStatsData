@@ -11178,6 +11178,15 @@
       "hubs": [],
       "online": false,
       "fetched_at": "2027-01-01T05:49:01Z"
+    },
+    {
+      "players": 17,
+      "soft_max_players": 70,
+      "hubs": [
+        1
+      ],
+      "online": true,
+      "fetched_at": "2027-01-01T14:40:58Z"
     }
   ]
 }
